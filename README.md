@@ -1,43 +1,18 @@
 <div align="center">
-<img src="./assets/banner.svg" width="100%" alt="Trefty — The Digital Atelier">
+<img src="./assets/banner.svg" width="100%" alt="Stefania Iriza — Trefty" />
 
-# Stefania Iriza
-
-**Code meets creativity.**
-
-*Structured logic. Unstructured imagination.*
+[Repositories](https://github.com/Trefty?tab=repositories) · [Activity](https://github.com/Trefty)
 
 </div>
 
----
+## Projects
 
-## 01 / The Atelier
+<table>
+<tr><td width="50%"><a href="https://github.com/Trefty/Licenta"><img src="./assets/licenta.svg" alt="Licenta" width="100%"></a></td><td width="50%"><a href="https://github.com/Trefty/ProiectABD"><img src="./assets/abd.svg" alt="ProiectABD" width="100%"></a></td></tr>
+<tr><td><a href="https://github.com/Trefty/Proiect_Sincretic"><img src="./assets/sincretic.svg" alt="Proiect Sincretic" width="100%"></a></td><td><a href="https://github.com/Trefty/Laborator6Stefania"><img src="./assets/lab.svg" alt="Laborator 6" width="100%"></a></td></tr>
+</table>
 
-Welcome to my digital atelier — a space for software projects, creative experiments and ideas brought to life through code.
+## Activity
 
-## 02 / Technical Palette
+[View contributions and activity](https://github.com/Trefty)
 
-![Java](https://img.shields.io/badge/Java-2044A5?style=for-the-badge&logoColor=F5F0E4)
-![HTML](https://img.shields.io/badge/HTML-F5F0E4?style=for-the-badge&logo=html5&logoColor=2044A5)
-![Git](https://img.shields.io/badge/Git-2044A5?style=for-the-badge&logo=git&logoColor=F5F0E4)
-
----
-
-## 03 / Selected Works
-
-| Project | Collection |
-| :--- | :--- |
-| [Licenta](https://github.com/Trefty/Licenta) | Academic work |
-| [ProiectABD](https://github.com/Trefty/ProiectABD) | Software projects |
-| [Proiect Sincretic](https://github.com/Trefty/Proiect_Sincretic) | Experiments |
-| [Laborator 6](https://github.com/Trefty/Laborator6Stefania) | Learning |
-
----
-
-<div align="center">
-
-<img src="./assets/signature.svg" width="320" alt="Fractured porcelain spiral">
-
-*Perfection is not the purpose. Creation is.*
-
-</div>
