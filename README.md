@@ -14,7 +14,7 @@
 
 <img src="./assets/activity-heading.svg" width="100%" alt="GitHub activity" />
 
-<a href="https://github.com/Trefty"><img src="https://github-readme-stats.vercel.app/api?username=Trefty&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;bg_color=ffffff&amp;title_color=2044a5&amp;text_color=2044a5&amp;icon_color=2044a5&amp;border_color=2044a5" alt="GitHub statistics" width="54%"></a>
-<a href="https://github.com/Trefty?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trefty&amp;layout=compact&amp;bg_color=ffffff&amp;title_color=2044a5&amp;text_color=2044a5&amp;border_color=2044a5" alt="Repository languages" width="43%"></a>
+<a href="https://github.com/Trefty"><img src="https://github-readme-stats.vercel.app/api?username=Trefty&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;bg_color=140c25&amp;title_color=e85bd0&amp;text_color=e9d5ff&amp;icon_color=ff36b7&amp;border_color=a855f7" alt="GitHub statistics" width="54%"></a>
+<a href="https://github.com/Trefty?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trefty&amp;layout=compact&amp;bg_color=140c25&amp;title_color=e85bd0&amp;text_color=e9d5ff&amp;border_color=a855f7" alt="Repository languages" width="43%"></a>
 
 </div>
