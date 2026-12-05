@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./c20fb29c-7014-48f8-bcf1-518573275ae9.webp" width="100%" alt="Stefania Iriza — Trefty" />
+<img src="./gaming-background-dark-purple-vector.jpg" width="100%" alt="Game Over — gaming banner" />
 
 [Repositories](https://github.com/Trefty?tab=repositories) · [Portfolio](https://trefty.github.io/Trefty/)
 
